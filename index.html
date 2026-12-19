@@ -1069,9 +1069,11 @@ nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px} nav button{font-
 .special-invitation{margin:28px auto 0;padding:24px 12px} .special-invitation h2{line-height:1.3} .special-invitation .special-heading{color:#315a47}
 .count{font-size:16px;max-width:740px;width:100%;margin:12px auto 0} .count h2{font-family:Cinzel,serif;font-size:clamp(20px,4vw,28px);margin:14px 0;color:#315a47} html[lang=ta] .count h2{font-family:'Noto Serif Tamil',serif} .time-grid{gap:8px;margin:18px auto} .time-label{color:#6e6655} .married-celebration{background:#fffdf5;border:1px solid #b59b60;border-radius:22px;padding:25px 18px;margin:20px auto;max-width:650px} .married-celebration h3{border:0;padding:0;margin:12px 0} .celebration-heart{font-size:52px;color:#b59b60} .celebration-decoration{color:#b59b60;margin:15px 0} .celebration-names{font-size:clamp(25px,5vw,38px)} .celebration-wish{color:#80652e} .celebration-love{font-style:italic}
 @media(max-width:600px){main{padding:8px 10px} section,.couple-section{padding:24px 14px;margin:18px auto} .couple-container{gap:8px;align-items:flex-start} .couple-heart{align-self:center} .time-label{font-size:10px} .family-category{font-size:17px} .relative-block{padding:12px 0} .dk-advertisement{padding:30px 15px}}
+
+/* Final family corrections */
+.inline-degree{display:inline;font-family:Lora,Georgia,serif;font-size:.48em;font-weight:600;color:#80652e;letter-spacing:0;white-space:nowrap;vertical-align:baseline} .relative-name .inline-degree{font-size:.65em} .person h3 .inline-degree{font-size:.56em} .special-name .inline-degree{font-size:.48em} .premium-invitation .divine-heading,.premium-invitation .divine-name{width:100%;max-width:100%;margin-left:auto;margin-right:auto;text-align:center;letter-spacing:normal;overflow-wrap:normal;word-break:normal;line-height:1.7} .blessing-line{display:block;text-align:center} .premium-invitation .divine-name{font-size:clamp(13px,3.5vw,18px)} #ta .divine-name,#ta .divine-heading{font-family:'Noto Serif Tamil',serif} .premium-invitation .relative-details{display:block;font-size:14px;font-style:italic;color:#6e6655;margin:4px auto} @media(max-width:600px){.premium-invitation .royal-name{font-size:clamp(25px,6.5vw,38px)} #ta .premium-invitation .royal-name{font-size:clamp(21px,5.4vw,30px)} .special-invitation .special-name{font-size:clamp(23px,5.7vw,32px)} .person h3{overflow-wrap:normal}}
 </style>
 </head>
-
 <body><audio id="weddingMusic" loop="" preload="auto">
 <source src="./Music/Wedding_song.m4a" type="audio/mp4"/>
 </audio>
@@ -1081,7 +1083,7 @@ nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px} nav button{font-
 <div class="intro">
 <p>Divine blessings</p>
 <h1>Kishore Kumar<br/>&amp;
-        <br>Subasri</br></h1>
+        <br/>Subasri</h1>
 <p>12 February 2027</p>
 <button id="enter">Open Royal Invitation</button>
 </div>
@@ -1103,30 +1105,29 @@ nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px} nav button{font-
 <button data-language="ta">தமிழ்</button>
 <button id="music">Play sample music</button>
 </nav>
-<main><section class="couple-portrait" id="couplePortrait"><p class="royal-label" data-en="Two souls · One beautiful beginning" data-ta="இரு இதயங்கள் · ஓர் இனிய தொடக்கம்">Two souls · One beautiful beginning</p><div class="portrait-frame"><img alt="Kishore Kumar and Subasri" onerror="this.closest('#couplePortrait').classList.add('missing-photo')" src="./Images/photo_couple.jpeg"/></div><h2 class="portrait-name" data-en="Kishore &amp; Subasri" data-ta="கிஷோர் &amp; சுபஸ்ரீ">Kishore &amp; Subasri</h2><p class="portrait-quote" data-en="Together is a beautiful place to be." data-ta="இணைந்த இதயங்கள் என்றும் இனிமை.">Together is a beautiful place to be.</p></section>
+<main><section class="couple-portrait" id="couplePortrait"><p class="royal-label" data-en="Two souls · One beautiful beginning" data-ta="இரு இதயங்கள் · ஓர் இனிய தொடக்கம்">Two souls · One beautiful beginning</p><div class="portrait-frame"><img alt="Kishore Kumar and Subasri" onerror="this.closest('#couplePortrait').classList.add('missing-photo')" src="./Images/couple.jpeg"/></div><h2 class="portrait-name" data-en="Kishore &amp; Subasri" data-ta="கிஷோர் &amp; சுபஸ்ரீ">Kishore &amp; Subasri</h2><p class="portrait-quote" data-en="Together is a beautiful place to be." data-ta="இணைந்த இதயங்கள் என்றும் இனிமை.">Together is a beautiful place to be.</p></section>
 <div id="en">
 <div class="couple-section">
 <h2 class="couple-heading">The Beautiful Couple</h2>
 <div class="couple-container">
 <div class="person">
-<img alt="Kishore Kumar" class="couple-photo" src="./Images/photo_groom.jpeg"/>
+<img alt="Kishore Kumar" class="couple-photo" src="./Images/groom.jpeg"/>
 <p class="person-label">THE GROOM</p>
-<h3>S. Kishore Kumar</h3>
-<p>DME., BBA</p>
+<h3>S. Kishore Kumar <span class="inline-degree">DME., BBA</span></h3>
+
 </div>
 <div class="couple-heart">♥</div>
 <div class="person">
-<img alt="Subasri" class="couple-photo" src="./Images/photo_bride.jpeg"/>
+<img alt="Subasri" class="couple-photo" src="./Images/Bride.jpeg"/>
 <p class="person-label">THE BRIDE</p>
-<h3>K. Subasri</h3>
-<p>M.Sc., M.Ed., NET</p>
+<h3>K. Subasri <span class="inline-degree">M.Sc., M.Ed., NET</span></h3>
+
 </div>
 </div>
 <p class="couple-quote">
                 Two Souls. One Beautiful Beginning.
             </p>
 </div>
-
 <section class="premium-invitation">
 <div class="invitation-ornament">
         ❦ ───────── ❦ ───────── ❦
@@ -1134,9 +1135,7 @@ nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px} nav button{font-
 <p class="divine-heading">
         With the Divine Blessings of
     </p>
-<p class="divine-name">
-        Adaiyapulam Sri Ellayamman &amp; Lord Murugan
-    </p>
+<p class="divine-name"><span class="blessing-line">Adaiyapulam Sri Ellayamman</span><span class="blessing-line">&amp; Lord Murugan</span></p>
 <h2 class="invitation-title">
         Wedding Invitation
     </h2>
@@ -1146,13 +1145,12 @@ nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px} nav button{font-
         family to grace the auspicious occasion
         of the wedding of
     </p>
-
 <div class="person-block">
 <p class="royal-label">THE GROOM</p>
 <h2 class="royal-name">
             S. Kishore Kumar
-        </h2>
-<p class="royal-degree">DME, BBA</p>
+         <span class="inline-degree">DME, BBA</span></h2>
+
 <p class="royal-profession">
             Director – Three Mount Impex Private Limited
         </p>
@@ -1161,28 +1159,24 @@ nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px} nav button{font-
         </p>
 <p class="parent-name">
             Mr. G. Srinivasan Mudaliar
-        </p>
+        </p><span class="relative-details">(Kishore Fabrication)</span>
 <span class="gold-ampersand">&amp;</span>
 <p class="parent-name">
             Mrs. S. Sridevi Srinivasan
         </p>
 </div>
-
 <div class="weds-block">
 <span class="weds-text">Weds</span>
 <div class="invitation-ornament">
             ────── ♡ ──────
         </div>
 </div>
-
 <div class="person-block">
 <p class="royal-label">THE BRIDE</p>
 <h2 class="royal-name">
             K. Subasri
-        </h2>
-<p class="royal-degree">
-            M.Sc., M.Ed., NET
-        </p>
+         <span class="inline-degree">M.Sc., M.Ed., NET</span></h2>
+
 <p class="royal-profession">
             Assistant Professor
         </p>
@@ -1200,7 +1194,6 @@ nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px} nav button{font-
 <div class="invitation-ornament">
         ❦ ───────── ❦
     </div>
-
 <div class="royal-date-block">
 <p class="royal-label">SAVE THE DATE</p>
 <h2 class="royal-date">
@@ -1244,17 +1237,17 @@ nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px} nav button{font-
 <div class="relative-block"><p class="relative-name">Muthukumara Swamy</p><span class="gold-ampersand">&amp;</span><p class="relative-name">Late Saroja</p></div>
 <div class="relative-block"><p class="relative-name">Late Rajagopal</p><span class="gold-ampersand">&amp;</span><p class="relative-name">Late Ranjitham</p></div>
 <h3 class="family-category">With love &amp; warm regards</h3>
-<div class="relative-block"><p class="relative-name">Mr. G. Srinivasan Mudaliar</p><span class="gold-ampersand">&amp;</span><p class="relative-name">Mrs. S. Sridevi Srinivasan</p></div>
+<div class="relative-block"><p class="relative-name">Mr. G. Srinivasan Mudaliar</p><span class="relative-details">(Kishore Fabrication)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">Mrs. S. Sridevi Srinivasan</p></div>
 <div class="relative-block"><p class="relative-name">Mr. M. Kannadhasan Mudaliar</p><span class="relative-details">(Export Fabrics)</span></div>
 <div class="relative-block"><span class="gold-ampersand">&amp;</span><p class="relative-name">Mrs. K. Malathi Kannadhasan</p></div>
-<div class="relative-block"><p class="relative-name">K. Aravind</p><span class="relative-details">B.E., MBA, Chennai</span></div>
+<div class="relative-block"><p class="relative-name">K. Aravind <span class="inline-degree">B.E., MBA</span></p><span class="relative-details">Chennai</span></div>
 <div class="special-invitation">
 <div class="special-decoration">❦ ───── ❦ ───── ❦</div>
 <p class="special-heading">
                     Eagerly awaiting your gracious presence
                 </p>
-<h2 class="special-name">S. Dinesh Kumar</h2>
-<p class="special-qualification">DCE, B.Com</p>
+<h2 class="special-name">S. Dinesh Kumar <span class="inline-degree">DCE, B.Com</span></h2>
+
 <div class="special-decoration">❦</div>
 </div>
 </section>
@@ -1264,17 +1257,17 @@ nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px} nav button{font-
 <div class="relative-block"><p class="relative-name">Mr. T. Anandan Mudaliar</p><span class="relative-details">(S. Rly.)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">Mrs. A. Mala</p></div>
 <div class="relative-block"><p class="relative-name">V. Manjula</p><span class="gold-ampersand">&amp;</span><p class="relative-name">Late T. Venkatesan Mudaliar</p></div>
 <h3 class="family-category">Aunts</h3>
-<div class="relative-block"><p class="relative-name">S. Chitra</p><span class="gold-ampersand">&amp;</span><p class="relative-name">Late Subramani</p></div>
-<div class="relative-block"><p class="relative-name">P. Padmavathi Palani</p><span class="relative-details">(Late)</span></div>
+<div class="relative-block"><p class="relative-name">S. Chitra</p><span class="relative-details">Bangalore</span><span class="gold-ampersand">&amp;</span><p class="relative-name">Late Subramani</p></div>
+<div class="relative-block"><p class="relative-name">P. Padmavathi Palani</p><span class="relative-details">(Late)</span></div><div class="relative-block"><p class="relative-name">S. Rukmani Ammal</p><span class="relative-details">Bangalore</span><span class="gold-ampersand">&amp;</span><p class="relative-name">Late A.T. Sivashankar Mudaliar</p></div><div class="relative-block"><p class="relative-name">S. Dharani Ammal</p><span class="relative-details">Vellore</span><span class="gold-ampersand">&amp;</span><p class="relative-name">Late A.M. Subramani Mudaliar</p></div>
 <h3 class="family-category">Elder Sisters &amp; Brothers-in-Law</h3>
 <div class="relative-block"><p class="relative-name">Mr. S. Ramesh Mudaliar</p><span class="relative-details">(Saresh Nidhi Agro Foods)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">Mrs. R. Sasikala</p></div>
-<div class="relative-block"><p class="relative-name">Mr. C. Senthil Kumar Mudaliar</p><span class="relative-details">MA, BL</span><span class="relative-details">(Advocate in High Court)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">Mrs. S. Vidhya</p></div>
-<div class="relative-block"><p class="relative-name">Mr. Dhanasekar Mudaliar</p><span class="relative-details">CA</span><span class="relative-details">(Target Corp India Pvt Ltd)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">Mrs. D. Kanchana</p><span class="relative-details">MCA</span></div>
+<div class="relative-block"><p class="relative-name">Mr. C. Senthil Kumar Mudaliar <span class="inline-degree">MA, BL</span></p><span class="relative-details">(Advocate in High Court)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">Mrs. S. Vidhya</p></div>
+<div class="relative-block"><p class="relative-name">Mr. Dhanasekar Mudaliar <span class="inline-degree">CA</span></p><span class="relative-details">(Target Corp India Pvt Ltd)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">Mrs. D. Kanchana <span class="inline-degree">MCA</span></p><span class="relative-details">Bangalore</span></div>
 <h3 class="family-category">In-Laws</h3>
-<div class="relative-block"><p class="relative-name">Mr. V. Karthikeyan</p><span class="relative-details">BE</span><span class="relative-details">(Movate Technology)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">Mrs. K. Sangavai</p><span class="relative-details">BE, ME</span></div>
-<div class="relative-block"><p class="relative-name">Mr. V. Muthukumaravel</p><span class="relative-details">BE</span><span class="relative-details">(Lotus Foot Wear)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">Mrs. M. Divya</p><span class="relative-details">BCA</span></div>
-<div class="relative-block"><p class="relative-name">A. Ragav</p><span class="relative-details">CA</span></div>
-<p class="relative-name">A. Sanjeev, <span class="over">CA</span></p>
+<div class="relative-block"><p class="relative-name">Mr. V. Karthikeyan <span class="inline-degree">BE</span></p><span class="relative-details">(Movate Technology)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">Mrs. K. Sangavai <span class="inline-degree">BE, ME</span></p></div>
+<div class="relative-block"><p class="relative-name">Mr. V. Muthukumaravel <span class="inline-degree">BE</span></p><span class="relative-details">(Lotus Foot Wear)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">Mrs. M. Divya <span class="inline-degree">BCA</span></p></div>
+<div class="relative-block"><p class="relative-name">A. Ragav <span class="inline-degree">CA</span></p></div>
+<p class="relative-name">A. Sanjeev, <span class="over inline-degree">CA</span></p>
 </section>
 <section class="little-stars">
 <h2 class="family-title">Our Little Stars</h2>
@@ -1283,7 +1276,7 @@ nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px} nav button{font-
 <p class="relative-name">S. Hiniya Sri</p>
 <p class="relative-name">S. Vinu karthik</p>
 <p class="relative-name">D. Rakshan Sai</p>
-<p class="relative-name">D. Mayuran Sai</p>
+<p class="relative-name">D. Mayooran Sai</p>
 <p class="relative-name">K. Hanvika</p>
 <p class="relative-name">K. Lugan Sai</p>
 <p class="relative-name">M. Tharush</p>
@@ -1296,7 +1289,7 @@ nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px} nav button{font-
 <h3 class="family-category">Reception</h3>
 <p class="event-time">11 February 2027 · From 6 PM · DJ Music</p>
 <h3 class="family-category">Muhurtham</h3>
-<p class="event-time">12 February 2027 · 6–7:30 AM · Kumbha Lagnam</p>
+<p class="event-time">12 February 2027 · 6–7:30 AM · Makara Lagnam</p>
 </section>
 </div>
 <div hidden="" id="ta">
@@ -1304,17 +1297,17 @@ nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px} nav button{font-
 <h2 class="couple-heading">மணமக்கள்</h2>
 <div class="couple-container">
 <div class="person">
-<img alt="கிஷோர் குமார்" class="couple-photo" src="./Images/photo_groom.jpeg"/>
+<img alt="கிஷோர் குமார்" class="couple-photo" src="./Images/groom.jpeg"/>
 <p class="person-label">மணமகன்</p>
-<h3>S. கிஷோர் குமார்</h3>
-<p>DME,BBA</p>
+<h3>S. கிஷோர் குமார் <span class="inline-degree">DME,BBA</span></h3>
+
 </div>
 <div class="couple-heart">♥</div>
 <div class="person">
-<img alt="சுபஸ்ரீ" class="couple-photo" src="./Images/photo_bride.jpeg"/>
+<img alt="சுபஸ்ரீ" class="couple-photo" src="./Images/Bride.jpeg"/>
 <p class="person-label">மணமகள்</p>
-<h3>K. சுபஸ்ரீ</h3>
-<p>M.Sc., M.Ed., NET</p>
+<h3>K. சுபஸ்ரீ <span class="inline-degree">M.Sc., M.Ed., NET</span></h3>
+
 </div>
 </div>
 <p class="couple-quote">
@@ -1322,26 +1315,12 @@ nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px} nav button{font-
             </p>
 </div>
 <section class="premium-invitation tamil-invitation">
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<p class="divine-name">அடையாபுலம் ஸ்ரீ எல்லையம்மன் துணை</p><h2 class="invitation-title">திருமண அழைப்பிதழ்</h2><p class="invitation-intro">
+<p class="divine-heading">இறைவன் திருவருளுடன்</p><p class="divine-name"><span class="blessing-line">அடையாபுலம் ஸ்ரீ எல்லையம்மன் துணை</span><span class="blessing-line">ஸ்ரீ முருகப்பெருமான் திருவருள் துணை</span></p><h2 class="invitation-title">திருமண அழைப்பிதழ்</h2><p class="invitation-intro">
             அருள்மிகு ஸ்ரீ முருகப்பெருமான் திருவருள் துணைக்கொண்டு தங்களையும்
             தங்கள் குடும்பத்தினரையும் அன்புடன் அழைக்கின்றோம்.
-          </p><div class="person-block"><p class="royal-label">திருவளர்ச்செல்வன்</p><h2 class="royal-name">S. கிஷோர் குமார்</h2><p class="royal-degree">DME, BBA</p><p class="royal-profession">The Director – Three Mount Impex Private Limited</p><p class="parent-name">திரு. G. சீனிவாசன் முதலியார்</p><span class="gold-ampersand">&amp;</span><p class="parent-name">திருமதி S. ஸ்ரீதேவி சீனிவாசன்
-           </p><p class="relationship-label">ஆகியோரின் மூத்த மகன்</p></div><div class="weds-text">♡</div><div class="person-block"><p class="royal-label">திருவளர்ச்செல்வி</p><h2 class="royal-name">K. சுபஸ்ரீ</h2><p class="royal-degree">M.Sc., M.Ed., NET</p><p class="royal-profession">Assistant Professor</p><p class="parent-name">திரு. M. கண்ணதாசன் முதலியார்</p><span class="gold-ampersand">&amp;</span><p class="parent-name">திருமதி K. மாலதி கண்ணதாசன்
-           </p><p class="relationship-label">ஆகியோரின் மகள்</p></div><div class="royal-date-block"><p class="royal-date">12.02.2027 வெள்ளிக்கிழமை</p><p class="royal-time">காலை 6.00 முதல் 7.30 மணிக்குள் · மகர லக்கினத்தில்</p><p class="royal-venue">ஸ்ரீ சேர்ந்தையன் மஹால், சென்னை – 600099</p></div><p class="invitation-intro">
+          </p><div class="person-block"><p class="royal-label">திருவளர்ச்செல்வன்</p><h2 class="royal-name">S. கிஷோர் குமார் <span class="inline-degree">DME, BBA</span></h2><p class="royal-profession">The Director – Three Mount Impex Private Limited</p><p class="parent-name">திரு. G. சீனிவாசன் முதலியார்</p><span class="relative-details">(Kishore Fabrication)</span><span class="gold-ampersand">&amp;</span><p class="parent-name">திருமதி S. ஸ்ரீதேவி சீனிவாசன்
+           </p><p class="relationship-label">ஆகியோரின் மூத்த மகன்</p></div><div class="weds-text">♡</div><div class="person-block"><p class="royal-label">திருவளர்ச்செல்வி</p><h2 class="royal-name">K. சுபஸ்ரீ <span class="inline-degree">M.Sc., M.Ed., NET</span></h2><p class="royal-profession">Assistant Professor</p><p class="parent-name">திரு. M. கண்ணதாசன் முதலியார்</p><span class="gold-ampersand">&amp;</span><p class="parent-name">திருமதி K. மாலதி கண்ணதாசன்
+           </p><p class="relationship-label">ஆகியோரின் மகள்</p></div><div class="royal-date-block"><p class="royal-date">12.02.2027 வெள்ளிக்கிழமை</p><p class="royal-time">காலை 6.00 முதல் 7.30 மணிக்குள் · மகர லக்கினம்</p><p class="royal-venue">ஸ்ரீ சேர்ந்தையன் மஹால், சென்னை – 600099</p></div><p class="invitation-intro">
             தாங்கள் சுற்றமும் நட்பும் சூழ வருகை தந்து மணமக்களை வாழ்த்தியருளுமாறு
             அன்புடன் அழைக்கின்றோம்.
           </p></section>
@@ -1352,19 +1331,19 @@ nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px} nav button{font-
 <div class="relative-block"><p class="relative-name">T. புவனேஸ்வரி அம்மாள்</p><span class="gold-ampersand">&amp;</span><p class="relative-name">லேட் T. தாயுமானவன் முதலியார்</p></div>
 <h3 class="family-category">மணமகள் முன்னோர்</h3>
 <div class="relative-block"><p class="relative-name">முத்துக்குமார சுவாமி</p><span class="gold-ampersand">&amp;</span><p class="relative-name">லேட் சரோஜா</p></div>
-<div class="relative-block"><p class="relative-name">லேட் ராஜகோபால்</p><span class="gold-ampersand">&amp;</span><p class="relative-name">லேட் ரஞ்சிதம்</p></div>
+<div class="relative-block"><p class="relative-name">லேட் இராஜகோபால்</p><span class="gold-ampersand">&amp;</span><p class="relative-name">லேட் இரஞ்சிதம்</p></div>
 <h3 class="family-category">அன்புடன் அழைக்கும்</h3>
-<div class="relative-block"><p class="relative-name">திரு. G. சீனிவாசன் முதலியார்</p><span class="gold-ampersand">&amp;</span><p class="relative-name">திருமதி S. ஸ்ரீதேவி சீனிவாசன்</p></div>
+<div class="relative-block"><p class="relative-name">திரு. G. சீனிவாசன் முதலியார்</p><span class="relative-details">(Kishore Fabrication)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">திருமதி S. ஸ்ரீதேவி சீனிவாசன்</p></div>
 <div class="relative-block"><p class="relative-name">திரு. M. கண்ணதாசன் முதலியார்</p><span class="relative-details">(Export Fabrics)</span></div>
 <div class="relative-block"><span class="gold-ampersand">&amp;</span><p class="relative-name">திருமதி K. மாலதி கண்ணதாசன்</p></div>
-<div class="relative-block"><p class="relative-name">K. அரவிந்த்</p><span class="relative-details">B.E., MBA, சென்னை</span></div>
+<div class="relative-block"><p class="relative-name">K. அரவிந்த் <span class="inline-degree">B.E., MBA</span></p><span class="relative-details">சென்னை</span></div>
 <div class="special-invitation">
 <div class="special-decoration">❦ ───── ❦ ───── ❦</div>
 <p class="special-heading">
                     தங்களை அன்புடன் எதிர்நோக்கும்
                 </p>
-<h2 class="special-name">S. தினேஷ் குமார்</h2>
-<p class="special-qualification">DCE, B.Com</p>
+<h2 class="special-name">S. தினேஷ் குமார் <span class="inline-degree">DCE, B.Com</span></h2>
+
 <div class="special-decoration">❦</div>
 </div>
 </section>
@@ -1374,20 +1353,20 @@ nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px} nav button{font-
 <div class="relative-block"><p class="relative-name">திரு. T. ஆனந்தன் முதலியார்</p><span class="relative-details">(S. Rly.)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">திருமதி A. மாலா</p></div>
 <div class="relative-block"><p class="relative-name">V. மஞ்சுளா</p><span class="gold-ampersand">&amp;</span><p class="relative-name">லேட் T. வெங்கடேசன் முதலியார்</p></div>
 <h3 class="family-category">அத்தை</h3>
-<div class="relative-block"><p class="relative-name">S. சித்ரா</p><span class="gold-ampersand">&amp;</span><p class="relative-name">லேட் சுப்பிரமணி</p></div>
-<div class="relative-block"><p class="relative-name">P. பத்மாவதி பழனி</p><span class="relative-details">(Late)</span></div>
+<div class="relative-block"><p class="relative-name">S. சித்ரா</p><span class="relative-details">பெங்களூரு</span><span class="gold-ampersand">&amp;</span><p class="relative-name">லேட் சுப்பிரமணி</p></div>
+<div class="relative-block"><p class="relative-name">P. பத்மாவதி பழனி</p><span class="relative-details">(Late)</span></div><div class="relative-block"><p class="relative-name">S. ருக்மணி அம்மாள்</p><span class="relative-details">பெங்களூரு</span><span class="gold-ampersand">&amp;</span><p class="relative-name">மறைந்த A.T. சிவசங்கர் முதலியார்</p></div><div class="relative-block"><p class="relative-name">S. தரணி அம்மாள்</p><span class="relative-details">வேலூர்</span><span class="gold-ampersand">&amp;</span><p class="relative-name">மறைந்த A.M. சுப்பிரமணி முதலியார்</p></div>
 <h3 class="family-category">அக்கா மற்றும் அத்தான்கள்</h3>
 <div class="relative-block"><p class="relative-name">திரு. S. ரமேஷ் முதலியார்</p><span class="relative-details">(Saresh Nidhi Agro Foods)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">திருமதி R. சசிகலா</p></div>
-<div class="relative-block"><p class="relative-name">திரு. C. செந்தில் குமார் முதலியார்</p><span class="relative-details">MA, BL</span><span class="relative-details">(உயர்நீதிமன்ற வழக்கறிஞர்)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">திருமதி S. வித்யா</p></div>
-<div class="relative-block"><p class="relative-name">திரு. தனசேகர் முதலியார்</p><span class="relative-details">CA</span><span class="relative-details">(Target Corp India Pvt Ltd)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">திருமதி D. காஞ்சனா</p><span class="relative-details">MCA</span></div>
+<div class="relative-block"><p class="relative-name">திரு. C. செந்தில் குமார் முதலியார் <span class="inline-degree">MA, BL</span></p><span class="relative-details">(உயர்நீதிமன்ற வழக்கறிஞர்)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">திருமதி S. வித்யா</p></div>
+<div class="relative-block"><p class="relative-name">திரு. தனசேகர் முதலியார் <span class="inline-degree">CA</span></p><span class="relative-details">(Target Corp India Pvt Ltd)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">திருமதி D. காஞ்சனா <span class="inline-degree">MCA</span></p><span class="relative-details">பெங்களூரு</span></div>
 <h3 class="family-category">மைத்துனர் மற்றும் மைத்துனிகள்</h3>
-<div class="relative-block"><p class="relative-name">திரு. V. கார்த்திகேயன்</p><span class="relative-details">BE</span><span class="relative-details">(Movate Technology)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">திருமதி K. சங்கவை</p><span class="relative-details">BE, ME</span></div>
-<div class="relative-block"><p class="relative-name">திரு. V. முத்துக்குமாரவேல்</p><span class="relative-details">BE</span><span class="relative-details">(Lotus Foot Wear)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">திருமதி M. திவ்யா</p><span class="relative-details">BCA</span></div><div class="relative-block"><p class="relative-name">A. ராகவ்</p><span class="relative-details">CA</span></div>
-<p class="relative-name">A. சஞ்சீவ், <span class="over">CA</span></p>
+<div class="relative-block"><p class="relative-name">திரு. V. கார்த்திகேயன் <span class="inline-degree">BE</span></p><span class="relative-details">(Movate Technology)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">திருமதி K. சங்கவை <span class="inline-degree">BE, ME</span></p></div>
+<div class="relative-block"><p class="relative-name">திரு. V. முத்துக்குமாரவேல் <span class="inline-degree">BE</span></p><span class="relative-details">(Lotus Foot Wear)</span><span class="gold-ampersand">&amp;</span><p class="relative-name">திருமதி M. திவ்யா <span class="inline-degree">BCA</span></p></div><div class="relative-block"><p class="relative-name">A. ராகவ் <span class="inline-degree">CA</span></p></div>
+<p class="relative-name">A. சஞ்சீவ், <span class="over inline-degree">CA</span></p>
 </section>
 <section class="little-stars">
 <h2 class="family-title">குட்டீஸ்</h2>
-<p class="relative-name">R. சரேஷ் நிதி</p>
+<p class="relative-name">R. சாரேஷ் நிதி</p>
 <p class="relative-name">R. கிஷான் நிதி</p>
 <p class="relative-name">S. ஹினியா ஸ்ரீ</p>
 <p class="relative-name">S. வினு கார்த்திக்</p>
@@ -1405,11 +1384,9 @@ nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px} nav button{font-
 <h3 class="family-category">மணமக்கள் அழைப்பு</h3>
 <p class="event-time">11.02.2027 · மாலை 6 மணி முதல் · DJ இசை</p>
 <h3 class="family-category">சுபமுகூர்த்தம்</h3>
-<p class="event-time">12.02.2027 · காலை 6.00 – 7.30 · கும்ப லக்கினம்</p>
+<p class="event-time">12.02.2027 · காலை 6.00 – 7.30 · மகர லக்கினம்</p>
 </section>
 </div>
-
-
 <section>
 <h2 data-en="Sri Serndhaiyan Mahal" data-ta="ஸ்ரீ சேர்ந்தையன் மஹால்">
           Sri Serndhaiyan Mahal
@@ -1423,8 +1400,6 @@ nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px} nav button{font-
         Share on WhatsApp
       </button>
 </main>
-
-
 <footer class="dk-advertisement">
 <div class="dk-divider">
         ❦ ───────── ❦ ───────── ❦
